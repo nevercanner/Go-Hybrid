@@ -7,14 +7,14 @@
 #     is skipped, never force-pushed over.
 #   - On conflict: label bot:conflict + one evidence comment; W5 owns the
 #     docs-only policy, humans own real conflicts.
-#   - Cap: max_per_run=1 at */20 => at most 3 rebases/hour.
+#   - Cap: max_per_run=1 at nightly 04:17 UTC => at most 1 rebase/day.
 # Mutations (update-branch, labels) require SHEPHERD_MODE=live; in dry-run the
 # job reports candidates only.
 name: shepherd-rebase
 
 on:
   schedule:
-    - cron: "*/20 * * * *" # 3/hour cap enforced in-code (max_per_run=1)
+    - cron: "17 4 * * *" # nightly reconcile (max_per_run=1 in-code)
   workflow_dispatch:
 
 permissions:

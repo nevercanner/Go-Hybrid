@@ -125,7 +125,7 @@ jobs:
           tok = os.environ["GITHUB_TOKEN"]
           body = open("author-stage-comment.md").read()
           req = urllib.request.Request(
-              f"https://api.github.com/repos/limitlessprojects/Go-Hybrid/issues/{issue}/comments",
+              f"https://api.github.com/repos/nevercanner/Go-Hybrid/issues/{issue}/comments",
               data=json.dumps({"body": body}).encode(),
               headers={"Authorization": "token " + tok,
                        "Accept": "application/vnd.github+json",

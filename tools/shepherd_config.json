@@ -1,9 +1,9 @@
 {
-  "repo": "limitlessprojects/Go-Hybrid",
+  "repo": "nevercanner/Go-Hybrid",
   "log_branch": "automation/session-log",
   "log_path": "logs/SESSION.jsonl",
   "rebase": {
-    "schedule": "*/20 * * * *",
+    "schedule": "17 4 * * *",
     "max_per_run": 1,
     "behind_min": 50,
     "scan_window": 30,
